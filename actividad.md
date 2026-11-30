@@ -1,0 +1,1 @@
+# Ejemplo de actividad del uso de Git
